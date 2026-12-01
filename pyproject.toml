@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "guarded-llm-tools"
+version = "0.1.0"
+description = "Demonstration: an LLM proposes tool calls and drafts replies; the server decides what happens and what may be said."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+openai = ["openai>=1"]
+
+[tool.setuptools]
+packages = ["guarded_tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
